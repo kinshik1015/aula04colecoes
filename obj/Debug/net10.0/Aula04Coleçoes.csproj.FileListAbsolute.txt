@@ -1,0 +1,14 @@
+D:\kinshik2ds\Aula04Coleçoes\bin\Debug\net10.0\Aula04Coleçoes.exe
+D:\kinshik2ds\Aula04Coleçoes\bin\Debug\net10.0\Aula04Coleçoes.deps.json
+D:\kinshik2ds\Aula04Coleçoes\bin\Debug\net10.0\Aula04Coleçoes.runtimeconfig.json
+D:\kinshik2ds\Aula04Coleçoes\bin\Debug\net10.0\Aula04Coleçoes.dll
+D:\kinshik2ds\Aula04Coleçoes\bin\Debug\net10.0\Aula04Coleçoes.pdb
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\Aula04Coleçoes.GeneratedMSBuildEditorConfig.editorconfig
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\Aula04Coleçoes.AssemblyInfoInputs.cache
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\Aula04Coleçoes.AssemblyInfo.cs
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\Aula04Coleçoes.csproj.CoreCompileInputs.cache
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\Aula04Coleçoes.dll
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\refint\Aula04Coleçoes.dll
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\Aula04Coleçoes.pdb
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\Aula04Coleçoes.genruntimeconfig.cache
+D:\kinshik2ds\Aula04Coleçoes\obj\Debug\net10.0\ref\Aula04Coleçoes.dll
